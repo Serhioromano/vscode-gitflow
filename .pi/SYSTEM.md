@@ -11,6 +11,10 @@ variant-aware implementation layer.
 - **Build tools:** Node 24 in CI; use `npm ci` and the locked `@vscode/vsce` (`vsce`). The tag workflow installs `ovsx` separately to keep its Node type requirements out of the extension.
 - **Repo:** `https://github.com/Serhioromano/vscode-gitflow`
 
+## Project conventions
+
+Follow the [commit policy](APPEND_SYSTEM.md#commit-policy) for direct requests and user-invoked workflows.
+
 ## Source tree
 
 ```

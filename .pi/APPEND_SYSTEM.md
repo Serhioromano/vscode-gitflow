@@ -59,7 +59,12 @@ After every change, output a short commit-message summary to the user.
 - Describe what changed and why — one to three lines.
 - Format it as a ready-to-use commit message.
 - Display it prominently so the user can copy-paste.
-- Never commit changes — the user commits manually.
+
+## Commit policy
+
+- Do not commit by default. A request for a commit message is not a request to commit.
+- If the user explicitly instructs you to commit, directly or through a prompt or workflow they invoke, commit the requested changes after required checks pass. Do not ask for confirmation again.
+- Exclude unrelated changes, including staged ones. A commit instruction alone does not authorize a push, PR or merge.
 
 ## GitHub CLI
 
