@@ -336,7 +336,9 @@ export class GitFlowAVH extends GitFlowImplementation {
             this.logger.log(`${prefix} ${this._ucf(type)} start completed`, '', LogLevels.info);
             ctx.onComplete();
             vscode.commands.executeCommand('gitflow.refreshT');
-            if(type === 'release' || type === 'hotfix') this._bumpVersion(ctx, safeName);
+            if (type === 'release' || type === 'hotfix') {
+                this._bumpVersion(ctx, safeName);
+            }
         });
     }
 

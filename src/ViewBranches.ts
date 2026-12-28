@@ -131,8 +131,12 @@ export class TreeViewBranches implements vscode.TreeDataProvider<Flow | FolderNo
 
         // Sort: folders first, then branches
         result.sort((a, b) => {
-            if (a instanceof FolderNode && !(b instanceof FolderNode)) return -1;
-            if (!(a instanceof FolderNode) && b instanceof FolderNode) return 1;
+            if (a instanceof FolderNode && !(b instanceof FolderNode)) {
+                return -1;
+            }
+            if (!(a instanceof FolderNode) && b instanceof FolderNode) {
+                return 1;
+            }
             return a.label.localeCompare(b.label);
         });
 
