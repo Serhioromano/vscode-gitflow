@@ -7,7 +7,8 @@ variant-aware implementation layer.
 - **Language:** TypeScript ^6.0.3 → compiled to `out/extension.js`
 - **Bundle:** esbuild (single `out/extension.js`), external: `vscode`
 - **VS Code engine:** `>=1.64.0`
-- **Target:** Node 14.x
+- **Extension target:** Node 14.x
+- **Build tools:** Node 24 in CI; use `npm ci` and the locked `@vscode/vsce` (`vsce`). The tag workflow installs `ovsx` separately to keep its Node type requirements out of the extension.
 - **Repo:** `https://github.com/Serhioromano/vscode-gitflow`
 
 ## Source tree
@@ -171,11 +172,3 @@ for command titles, config descriptions, view names.
 | `path` | string | `""` | Custom git-flow executable path |
 | `variant` | `auto`/`avh`/`next` | `auto` | Which git-flow implementation to use |
 | `autoBumpVersion` | bool | `false` | Auto-bump version on release/hotfix finish |
-
-## Known lint exceptions
-
-These pre-existing issues appear in every lint run — ignore:
-- `@typescript-eslint/semi` rule-not-found across all files (eslint version mismatch)
-- `curly` warnings at lines 134-135 of `ViewBranches.ts` and line 339 of `GitFlowAVH.ts`
-
-
