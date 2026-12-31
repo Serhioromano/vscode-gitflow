@@ -2,8 +2,9 @@
 
 All notable changes to the "gitflow" extension will be documented in this file.
 
-## [Unreleased] 12/28/2026
+## [Unreleased] 12/31/2026
 
+- fix: patch remaining Dependabot alerts — `glob` → 15.0.20 (override `glob@>=10.0.0` → `^15.0.14`) and `js-yaml` → 4.3.3 (#123)
 - fix: update packaging tools and `css-select` to resolve `css-what` 8.1.0 and `domutils` 4.1.2 in development dependencies (#120)
 - fix: patch `minimatch` → 11.0.7, `qs` → 6.17.1 and `serialize-javascript` → 7.1.4; `glob` raised to 14.0.4 because glob@10 silently matches nothing with minimatch@11 (#115)
 - fix: bump vulnerable transitive dependencies — `undici` → 7.30.2, `markdown-it` → 14.3.3, `follow-redirects` → 1.16.3, `brace-expansion` → 1.1.21 / 2.1.7 / 5.0.12, `js-yaml` → 4.3.2 — closing the remaining Dependabot alerts (#112)
